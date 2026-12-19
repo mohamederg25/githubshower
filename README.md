@@ -121,7 +121,7 @@ If a resolved picture fails to load in the browser, renderers should fall back t
 
 ## Caching
 
-The parsed list is cached in `localStorage` for 10 minutes, keyed per user. `force: true` or `clearCache()` bypasses it. Editing a README or adding a repository therefore shows up on the next fetch, without redeploying the page.
+The parsed list is cached in `localStorage` for 10 minutes, keyed per user. `force: true` or `clearCache()` bypasses it. Editing a README or adding a repository therefore shows up on the next fetch, without redeploying the page. `demo.html` also reloads the data once every 30 minutes while the page is visible.
 
 ## Errors
 

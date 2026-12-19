@@ -419,6 +419,14 @@
     });
 
     load(input.value.trim());
+
+    // Reload the data once every 30 minutes, but only when the page is visible.
+    const REFRESH_INTERVAL_MS = 30 * 60 * 1000;
+    setInterval(() => {
+      if (document.hidden) return;
+      const username = input.value.trim();
+      if (username) load(username, { force: true });
+    }, REFRESH_INTERVAL_MS);
   </script>
 </body>
 </html>
