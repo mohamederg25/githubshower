@@ -1,3 +1,12 @@
+<!-- PORTFOLIO
+{
+  "title": "GitHub Fetcher",
+  "summary": "Dependency-free browser module that reads a GitHub profile's README metadata and returns a sorted, cached project list with resolved preview images.",
+  "tags": ["JavaScript", "ES modules", "GitHub API", "localStorage"],
+  "role": "Solo project",
+  "status": "Completed"
+}
+-->
 # GitHub Fetcher
 
 A small browser-only ES module that turns a GitHub profile into a live project gallery. It reads a user's public repositories, keeps the ones whose README declares a `PORTFOLIO` metadata block, resolves a preview picture, and returns plain JavaScript objects you can render any way you like.
@@ -81,19 +90,7 @@ const meta = parsePortfolioBlock(readmeText);
 Add this block anywhere in a public repository's `README.md`:
 
 ````md
-<!-- PORTFOLIO
-{
-  "title": "Project name",
-  "summary": "One or two sentences describing what it does and who it is for.",
-  "image": "assets/preview.png",
-  "tags": ["ESP32", "MQTT", "React"],
-  "role": "Firmware and web dashboard",
-  "team": true,
-  "demo": "https://example.com",
-  "featured": true,
-  "status": "Completed"
-}
--->
+
 ````
 
 | Field | Type | Behaviour |
