@@ -151,12 +151,3 @@ The portfolio imports this module through a thin adapter, `../plugin/github.js`,
 
 ## Project metadata
 
-<!-- PORTFOLIO
-{
-  "title": "GitHub Fetcher",
-  "summary": "Dependency-free browser module that reads a GitHub profile's README metadata and returns a sorted, cached project list with resolved preview images.",
-  "tags": ["JavaScript", "ES modules", "GitHub API", "localStorage"],
-  "role": "Solo project",
-  "status": "Completed"
-}
--->
